@@ -1,0 +1,4 @@
+interface:
+  display_name: "Let C Free"
+  short_description: "Keep temporary work off the C drive"
+  default_prompt: "Use $let-c-free to keep temporary files out of C: and store work artifacts in project buffer folders."
